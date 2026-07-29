@@ -63,9 +63,23 @@ button,
 }
 
 .brand {
-  font-size: 1.4rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.brand-logo {
+  display: circle;
+  height: 62px;
+  width: auto;
+}
+
+.brand-text {
+  font-size: 1.7rem;
   font-weight: 900;
   letter-spacing: 0.1em;
+  color: var(--text);
 }
 
 .site-nav {
@@ -123,9 +137,10 @@ button,
 .hero-background {
   position: absolute;
   inset: 0;
-  background-image: url('https://images.unsplash.com/photo-1499799169764-5e67f4a6d6b0?auto=format&fit=crop&w=1400&q=80');
-  background-size: cover;
+  background-image: url('/hero-bg.jpg');
+  background-size: 99%;
   background-position: center;
+  background-repeat: no-repeat;
   filter: saturate(0.44) brightness(0.56) contrast(1.1);
   opacity: 0.8;
   z-index: 0;
@@ -157,6 +172,12 @@ button,
   z-index: 1;
 }
 
+.hero.home-hero .hero-content {
+  max-width: 600px;
+  justify-self: start;
+  margin-left: 2.5rem;
+}
+
 .eyebrow {
   display: inline-flex;
   text-transform: uppercase;
@@ -168,18 +189,19 @@ button,
 
 .hero h1,
 .page-hero h1 {
-  font-size: clamp(2.6rem, 5vw, 4.4rem);
+  font-size: clamp(2.9rem, 8vw, 4.5rem);
   line-height: 1.02;
   margin: 0 0 20px;
-  max-width: 10ch;
+  max-width: 108ch;
 }
 
 .hero p,
 .page-hero p {
   max-width: 60ch;
   color: var(--muted);
-  line-height: 1.8;
+  line-height: 1.4;
   margin: 0 0 32px;
+  font-size: 1.25rem;
 }
 
 .hero-actions,
@@ -188,6 +210,31 @@ button,
   display: flex;
   gap: 16px;
   flex-wrap: wrap;
+}
+
+.hero-action-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.btn-hero {
+  min-width: 160px;
+  font-size: 0.95rem;
+  padding: 16px 24px;
+}
+
+.about-a7 .about-text {
+  display: grid;
+  gap: 18px;
+  max-width: 72ch;
+  color: var(--muted);
+}
+
+.section.about-a7 {
+  padding-top: 60px;
+  padding-bottom: 60px;
 }
 
 .btn {

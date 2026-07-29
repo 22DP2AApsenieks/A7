@@ -2,7 +2,10 @@
   <div class="app-shell">
     <header class="site-header">
       <div class="container header-inner">
-        <router-link class="brand" to="/">A7</router-link>
+        <router-link class="brand" to="/">
+          <img class="brand-logo" src="/a7-logo.jpeg" alt="A7 logo" />
+          <span class="brand-text"></span>
+        </router-link>
         <button class="nav-toggle" @click="navOpen = !navOpen" :aria-expanded="navOpen.toString()" aria-label="Atvērt navigāciju">
           Menu
         </button>

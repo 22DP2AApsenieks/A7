@@ -3,14 +3,14 @@
     <div class="container">
       <span class="eyebrow">Par mums</span>
       <h1>A7 komanda — kustība un ielas stils</h1>
-      <p>Mēs esam spēcīgi, motivēti un kreatīvi ielu vingrošanas entuziasti. Mūsu darbs ir veidot treniņus, nometnes un šovus, kas ir gan izcilas, gan atmiņā paliekošas.</p>
+      <p>Mēs sssesam spēcīgi, motivēti un kreatīvi ielu vingrošanas entuziasti. Mūsu darbs ir veidot treniņus, nometnes un šovus, kas ir gan izcilas, gan atmiņā paliekošas.</p>
     </div>
   </section>
 
   <section class="section about-content">
     <div class="container about-grid">
       <div>
-        <h2>Kas mēs esam</h2>
+        <h2>Kass mēs esam</h2>
         <p>A7 ir vieta, kur ielu vingrošana tiek darīta ar pārliecību. Mēs trenējam, organizējam un uzstājamies — vienmēr ar tumšu, ekstrēmu un elegantu estētiku.</p>
         <p>Mūsu galvenā vērtība ir kustības brīvība, dinamika un komandas gars. Mēs piedāvājam elastīgas programmas, kas ir piemērotas gan iesācējiem, gan pieredzējušiem sportistiem.</p>
       </div>
