@@ -269,6 +269,10 @@ button,
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
+#shows {
+  padding: 10px 0;
+}
+
 #camps {
   background: #000;
   border-top: 1px solid rgba(255, 255, 255, 0.06);
@@ -342,7 +346,7 @@ button,
   height: 100%;
   display: block;
   object-fit: cover;
-  transform: scale(0.9);
+  transform: scale(0.8);
   transform-origin: center;
   -webkit-clip-path: inset(10% 0 10% 0);
   clip-path: inset(10% 0 10% 0);
@@ -364,10 +368,10 @@ button,
   gap: 18px;
 }
 
-/* For the shows video, undo the scale so it fills its column */
+/* For the shows video, apply 20% smaller scale */
 #shows .detail-media video,
 #shows .detail-media .shows-video {
-  transform: none;
+  transform: scale(0.8);
   -webkit-clip-path: inset(10% 0 10% 0);
   clip-path: inset(10% 0 10% 0);
 }
