@@ -23,6 +23,7 @@ body {
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   background: var(--bg);
   color: var(--text);
+  line-height: 1.6;
 }
 
 img {
@@ -46,11 +47,16 @@ button,
   padding: 0 24px;
 }
 
+.section[id] {
+  scroll-margin-top: 100px;
+}
+
 .site-header {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(13, 13, 13, 0.9);
+  background: rgba(13, 13, 13, 0.86);
+  backdrop-filter: blur(14px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
@@ -90,12 +96,13 @@ button,
 
 .site-nav a {
   color: var(--muted);
-  transition: color 0.2s ease;
+  transition: color 0.2s ease, transform 0.2s ease;
 }
 
 .site-nav a:hover,
 .site-nav a:focus-visible {
   color: var(--text);
+  transform: translateY(-1px);
 }
 
 .nav-toggle {
@@ -118,27 +125,18 @@ button,
   padding: 140px 0 80px;
 }
 
-.hero-video {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0.22;
-}
-
 .hero-overlay {
   position: absolute;
   inset: 0;
   background: radial-gradient(circle at top left, rgba(214, 40, 40, 0.16), transparent 35%),
-    linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.86));
+    linear-gradient(180deg, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.9));
 }
 
 .hero-background {
   position: absolute;
   inset: 0;
   background-image: url('/hero-bg.jpg');
-  background-size: 99%;
+  background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   filter: saturate(0.44) brightness(0.56) contrast(1.1);
@@ -173,7 +171,7 @@ button,
 }
 
 .hero.home-hero .hero-content {
-  max-width: 600px;
+  max-width: 620px;
   justify-self: start;
   margin-left: 2.5rem;
 }
@@ -199,17 +197,9 @@ button,
 .page-hero p {
   max-width: 60ch;
   color: var(--muted);
-  line-height: 1.4;
+  line-height: 1.6;
   margin: 0 0 32px;
-  font-size: 1.25rem;
-}
-
-.hero-actions,
-.hero .btn,
-.page-hero .btn {
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
+  font-size: 1.15rem;
 }
 
 .hero-action-links {
@@ -223,18 +213,6 @@ button,
   min-width: 160px;
   font-size: 0.95rem;
   padding: 16px 24px;
-}
-
-.about-a7 .about-text {
-  display: grid;
-  gap: 18px;
-  max-width: 72ch;
-  color: var(--muted);
-}
-
-.section.about-a7 {
-  padding-top: 60px;
-  padding-bottom: 60px;
 }
 
 .btn {
@@ -257,6 +235,17 @@ button,
   color: #fff;
 }
 
+.btn-training-form {
+  margin-top: 28px;
+  background: #9f1d1d;
+  border-color: #851919;
+}
+
+.btn-training-form:hover,
+.btn-training-form:focus-visible {
+  background: #7c1919;
+}
+
 .btn-secondary {
   background: transparent;
   border-color: rgba(255, 255, 255, 0.18);
@@ -265,6 +254,25 @@ button,
 
 .section {
   padding: 80px 0;
+}
+
+#trainings {
+  background: #000;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+#about,
+#shows {
+  background: linear-gradient(145deg, rgba(12, 0, 0, 0.92), rgba(32, 5, 5, 0.95) 40%, rgba(0, 0, 0, 0.98));
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+#camps {
+  background: #000;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 .section-header {
@@ -278,68 +286,22 @@ button,
   margin: 0;
 }
 
-.card-grid,
-.image-grid,
 .about-grid,
-.highlight-grid,
-.detail-grid,
-.cta-grid {
+.detail-grid {
   display: grid;
   gap: 24px;
 }
 
-.card-grid {
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-}
-
-.card,
-.team-card {
-  background: var(--surface);
-  border: 1px solid rgba(255, 255, 255, 0.06);
-  border-radius: var(--radius);
-  overflow: hidden;
-}
-
-.card img,
-.team-card img {
-  width: 100%;
-  aspect-ratio: 16 / 11;
-  object-fit: cover;
-}
-
-.card-body,
-.team-card .card-body {
-  padding: 22px;
-}
-
-.card-body h3,
-.team-card h3 {
-  margin: 0 0 14px;
-}
-
-.card-body p {
-  margin: 0 0 18px;
-  color: var(--muted);
-  line-height: 1.7;
-}
-
-.link {
-  color: var(--accent);
-  font-weight: 700;
-}
-
-.highlight {
-  background: linear-gradient(135deg, rgba(214, 40, 40, 0.12), transparent 55%);
-}
-
-.highlight-grid {
-  grid-template-columns: 1.5fr 1fr;
+.about-grid {
+  grid-template-columns: 1fr 1fr;
   align-items: center;
 }
 
-.highlight-grid div {
+.about-text {
   display: grid;
   gap: 18px;
+  max-width: 72ch;
+  color: var(--muted);
 }
 
 .feature-list {
@@ -368,37 +330,87 @@ button,
   display: block;
 }
 
-.about-grid {
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
+.detail-media {
+  overflow: hidden;
 }
 
-.about-media img {
+.detail-media video,
+.detail-media .shows-video {
   border-radius: var(--radius);
-}
-
-.gallery .image-grid {
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-}
-
-.gallery img {
-  border-radius: var(--radius);
+  width: 100%;
   height: 100%;
+  display: block;
   object-fit: cover;
+  /* reduce overall size by 10% */
+  transform: scale(0.9);
+  transform-origin: center;
+  /* cut off 1cm from top and bottom */
+  -webkit-clip-path: inset(1cm 0 1cm 0);
+  clip-path: inset(1cm 0 1cm 0);
 }
 
-.cards-row {
-  background: var(--surface-alt);
+/* Shows section: larger video on right, text on left aligned and shifted left */
+#shows .detail-grid {
+  grid-template-columns: 38% 62%;
+  gap: 48px;
+  align-items: start;
 }
 
-.cta-split {
-  background: rgba(214, 40, 40, 0.08);
+#shows .shows-text {
+  text-align: left;
+  padding-right: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 }
 
-.cta-grid {
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  justify-content: space-between;
+/* For the shows video, undo the scale so it fills its column */
+#shows .detail-media video,
+#shows .detail-media .shows-video {
+  transform: none;
+  -webkit-clip-path: inset(1cm 0 1cm 0);
+  clip-path: inset(1cm 0 1cm 0);
+}
+
+.highlight {
+  background: linear-gradient(135deg, rgba(214, 40, 40, 0.12), transparent 55%);
+}
+
+.contacts .contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.contacts .contact-card {
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius);
+  padding: 28px;
+}
+
+.contacts .contact-card h3 {
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.contacts .contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+  color: var(--muted);
+}
+
+.contacts .contact-list a {
+  color: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .contacts .contact-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .site-footer {
@@ -426,14 +438,8 @@ button,
 
 @media (max-width: 900px) {
   .detail-grid,
-  .about-grid,
-  .highlight-grid,
-  .cta-grid {
+  .about-grid {
     grid-template-columns: 1fr;
-  }
-
-  .cta-grid {
-    text-align: center;
   }
 }
 
