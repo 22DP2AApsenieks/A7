@@ -53,7 +53,7 @@
           </ul>
         </div>
         <div class="detail-media">
-          <video class="shows-video" src="/shows-video.mp4" playsinline autoplay muted loop preload="metadata" poster="/hero-bg.jpg" aria-label="A7 show video"></video>
+          <img class="shows-video" src="/hero-bg.jpg" alt="A7 show preview" />
         </div>
       </div>
     </div>
