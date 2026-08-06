@@ -270,7 +270,8 @@ button,
 }
 
 #shows {
-  padding: 10px 0;
+  padding: 0;
+  margin: -40px 0;
 }
 
 #camps {
@@ -346,7 +347,7 @@ button,
   height: 100%;
   display: block;
   object-fit: cover;
-  transform: scale(0.8);
+  transform: scale(0.7);
   transform-origin: center;
   -webkit-clip-path: inset(10% 0 10% 0);
   clip-path: inset(10% 0 10% 0);
@@ -355,7 +356,7 @@ button,
 /* Shows section: larger video on right, text on left aligned and shifted left */
 #shows .detail-grid {
   grid-template-columns: 38% 62%;
-  gap: 48px;
+  gap: 24px;
   align-items: center;
 }
 
@@ -365,13 +366,26 @@ button,
   padding-top: 0.8rem;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 12px;
 }
 
-/* For the shows video, apply 20% smaller scale */
+#shows .shows-text h2 {
+  font-size: clamp(1.8rem, 2.5vw, 2.2rem);
+}
+
+#shows .shows-text p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+#shows .feature-list {
+  font-size: 1rem;
+}
+
+/* For the shows video, apply 30% smaller scale */
 #shows .detail-media video,
 #shows .detail-media .shows-video {
-  transform: scale(0.8);
+  transform: scale(0.7);
   -webkit-clip-path: inset(10% 0 10% 0);
   clip-path: inset(10% 0 10% 0);
 }
