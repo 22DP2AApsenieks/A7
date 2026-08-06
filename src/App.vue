@@ -7,7 +7,7 @@
           <span class="brand-text"></span>
         </a>
         <button class="nav-toggle" @click="navOpen = !navOpen" :aria-expanded="navOpen.toString()" aria-label="Atvērt navigāciju">
-          Menu
+          Navigācijas josla
         </button>
         <nav :class="['site-nav', { open: navOpen }]">
           <a href="#top" @click="closeNav">Sākums</a>

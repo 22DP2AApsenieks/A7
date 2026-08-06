@@ -5,11 +5,11 @@
     <div class="container hero-content">
       <span class="eyebrow">A7 ielu vingrotāji</span>
       <h1>A7 ielu vingrotāji</h1>
-      <p>Mēs esam ielu vingrošanas komanda, kas popularizē kustību, spēku un komandas garu — pieejami ikvienam, kurš vēlas izmēģināt kaut ko īpašu.</p>
+      <p>Mūsu mērķis - popolartizēt un padarīt pieejamu ielu vingrošanu ikvienam.</p>
       <div class="hero-action-links">
-        <a class="btn btn-hero btn-primary" href="#trainings">Skatīt treniņus</a>
-        <a class="btn btn-hero btn-secondary" href="#shows">Skatīt šovus</a>
-        <a class="btn btn-hero btn-secondary" href="#camps">Skatīt nometnes</a>
+        <a class="btn btn-hero btn-primary" href="#trainings">Treniņi</a>
+        <a class="btn btn-hero btn-secondary" href="#shows">Šovi</a>
+        <a class="btn btn-hero btn-secondary" href="#camps">Nometnes</a>
       </div>
     </div>
   </section>
@@ -18,18 +18,18 @@
     <div class="container">
       <div class="section-header">
         <span class="eyebrow">Treniņi</span>
-        <h2>Piedāvājam ielu vingrošanas treniņus ikvienam</h2>
+        <h2>Piedāvājam ielu vingrošanas treniņus</h2>
       </div>
       <div class="detail-grid">
         <div class="detail-media">
           <img :src="teamPhotoSrc" @error="onImgError" alt="A7 team photo" />
         </div>
         <div>
-          <p>Pa kreisi ir redzama bilde ar A7 sportistiem, tomēr treniņiem var pievienoties ikviens. Arī sievietēm un bērniem, palīdzam progresēt ikvienam </p>
+          <p>Šī bilde ir ar A7 sportistiem, tomēr treniņiem var pievienoties ikviens. Arī sievietēm un bērniem, palīdzam progresēt ikvienam </p>
           <ul class="feature-list">
             <li>Latvijas spēcīgāko ielu vingrotāju vadībā</li>
             <li>Rīgā, Bauskā un Ķekavā</li>
-            <li>Vedojam treniņus balstoties uz klienta vēlamajiem rezultātiem</li>
+            <li>Vedojam treniņus balstoties uz sportista vēlamajiem rezultātiem</li>
             <li>Treniņa beigās vienmēr neliels kopīgs izaicinājums visai grupai</li>
           </ul>
           <a class="btn btn-primary btn-training-form" href="https://docs.google.com/forms/d/e/1FAIpQLScx2y_j9wffW43_AfgOnQKryNw0M9ayDIfnjKGPNjDVMi-4Og/viewform?usp=dialog" target="_blank" rel="noreferrer">Pieteikties treniņiem</a>
@@ -109,7 +109,7 @@
           <ul class="contact-list">
             <li>Tālrunis: <a href="tel:+37112345678">+371 1234 5678</a></li>
             <li>Gmail: <a href="mailto:a7ieluvingrotaji@gmail.com">a7ieluvingrotaji@gmail.com</a></li>
-            <li>Statūti: Pieejami pēc pieprasījuma</li>
+            <li>Statūti: <a href="/Statūti.pdf" target="_blank" rel="noreferrer">Lejupielādēt</a></li>
           </ul>
         </div>
         <div class="contact-card">

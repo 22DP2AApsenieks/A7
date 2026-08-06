@@ -459,6 +459,35 @@ button,
   .about-grid {
     grid-template-columns: 1fr;
   }
+
+  #camps .detail-media {
+    order: 2;
+  }
+
+  #camps > div:last-child {
+    order: 1;
+  }
+
+  #shows .detail-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  #shows .shows-text {
+    padding-right: 0;
+  }
+
+  #shows .shows-text h2 {
+    font-size: clamp(1.6rem, 2.2vw, 2rem);
+  }
+
+  #shows .shows-text p {
+    font-size: 1rem;
+  }
+
+  #shows .detail-media {
+    width: 100%;
+  }
 }
 
 @media (max-width: 760px) {
@@ -472,6 +501,26 @@ button,
     padding: 18px;
     border-radius: 20px;
     display: none;
+  }
+
+  .hero.home-hero {
+    min-height: 100svh;
+    padding-top: 100px;
+    padding-bottom: 70px;
+  }
+
+  .hero.home-hero .hero-content {
+    max-width: 100%;
+    justify-self: center;
+    margin-left: 0;
+    text-align: center;
+    display: grid;
+    justify-items: center;
+  }
+
+  .hero.home-hero .hero-content p {
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .site-nav.open {
@@ -495,6 +544,41 @@ button,
   .page-hero {
     padding-top: 120px;
   }
+
+  .hero-action-links {
+    flex-direction: column;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .btn-hero {
+    min-width: unset;
+    width: 100%;
+  }
+
+  #shows {
+    margin: -10px 0;
+  }
+
+  #shows .shows-text {
+    padding-top: 0.5rem;
+  }
+
+  #shows .shows-text h2 {
+    font-size: 1.5rem;
+  }
+
+  #shows .shows-text p {
+    font-size: 0.95rem;
+  }
+
+  #shows .detail-media video,
+  #shows .detail-media .shows-video {
+    transform: scale(0.85);
+    -webkit-clip-path: inset(5% 0 5% 0);
+    clip-path: inset(5% 0 5% 0);
+  }
 }
 
 @media (max-width: 520px) {
@@ -508,6 +592,62 @@ button,
   }
 
   .btn {
+    width: 100%;
+  }
+
+  .hero-action-links {
+    flex-direction: column;
+  }
+
+  .btn-hero {
+    min-width: unset;
+  }
+
+  #shows {
+    margin: 0;
+  }
+
+  #shows .detail-grid {
+    gap: 20px;
+  }
+
+  #shows .shows-text {
+    gap: 10px;
+  }
+
+  #shows .shows-text h2 {
+    font-size: 1.3rem;
+  }
+
+  #shows .shows-text p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  #shows .feature-list {
+    font-size: 0.9rem;
+    gap: 8px;
+  }
+
+  #shows .detail-media video,
+  #shows .detail-media .shows-video {
+    transform: scale(0.8);
+    -webkit-clip-path: inset(5% 0 5% 0);
+    clip-path: inset(5% 0 5% 0);
+  }
+
+  #camps .detail-grid {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #camps .container > div {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #camps .detail-media {
+    order: 2;
     width: 100%;
   }
 }
