@@ -23,12 +23,6 @@
     <main>
       <HomeView />
     </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>A7 ielu vingrotāji — Tava ielu vingrošanas komanda.</p>
-      </div>
-    </footer>
   </div>
 </template>
 

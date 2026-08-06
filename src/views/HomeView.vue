@@ -5,7 +5,7 @@
     <div class="container hero-content">
       <span class="eyebrow">A7 ielu vingrotāji</span>
       <h1>A7 ielu vingrotāji</h1>
-      <p>Mūsu mērķis - popolartizēt un padarīt pieejamu ielu vingrošanu ikvienam.</p>
+      <p>Mūsu mērķis - popolartizēt un padarīt ielu vingrošanu pieejamu ikvienam.</p>
       <div class="hero-action-links">
         <a class="btn btn-hero btn-primary" href="#trainings">Treniņi</a>
         <a class="btn btn-hero btn-secondary" href="#shows">Šovi</a>
@@ -29,7 +29,7 @@
           <ul class="feature-list">
             <li>Latvijas spēcīgāko ielu vingrotāju vadībā</li>
             <li>Rīgā, Bauskā un Ķekavā</li>
-            <li>Vedojam treniņus balstoties uz sportista vēlamajiem rezultātiem</li>
+            <li>Vedojam grupu treniņus balstoties uz sportista vēlamajiem rezultātiem</li>
             <li>Treniņa beigās vienmēr neliels kopīgs izaicinājums visai grupai</li>
           </ul>
           <a class="btn btn-primary btn-training-form" href="https://docs.google.com/forms/d/e/1FAIpQLScx2y_j9wffW43_AfgOnQKryNw0M9ayDIfnjKGPNjDVMi-4Og/viewform?usp=dialog" target="_blank" rel="noreferrer">Pieteikties treniņiem</a>
@@ -43,12 +43,13 @@
       <div class="detail-grid">
         <div class="shows-text">
           <span class="eyebrow">Šovi</span>
-          <h2>Iespaidīgi uzstāšanās, kas atstāj iespaidu</h2>
-          <p>Mēs veidojam šovus festivāliem, publiskiem pasākumiem un korporatīvajiem notikumiem — ar skatuves dinamiku, stilīgu estētiku un publikas iesaisti.</p>
+          <h2>Piedāvājam daudzveidīgu šovu, kas neatstāj vienaldzīgos</h2>
+          <p>Esam izveidojuši šova komandu, kurā apvienojušies Latvijas labākie spēka un dinamikas atlēti.</p>
           <ul class="feature-list">
             <li>Festivāliem, korporatīvajiem un publiskajiem pasākumiem</li>
-            <li>Publikas iesaiste un vizuāli efektīvi elementi</li>
-            <li>Stils, drošība un skatuves dinamika</li>
+            <li>Pārdomāta katra sīkākā detaļa</li>
+            <li>Braucam ar saviem stieņiem, aksesuāriem un mūzikas iekārtām</li>
+            <li>Piedāvājam arī paši noorganizēt garākus pasākumus: Šovs + Kopīga iesildīšanās meistarklase + Nelielas, iekļaujošas sacensības skatītājiem</li>
           </ul>
         </div>
         <div class="detail-media">
@@ -65,11 +66,12 @@
       </div>
       <div>
         <span class="eyebrow">Nometnes</span>
-        <h2>Intensīvas nometnes, kas paceļ līmeni</h2>
-        <p>A7 nometnes ir pilna dienas programma ar vingrošanu, komandas aktivitātēm, šovu sagatavošanu un lielisku atmosfēru.</p>
+        <h2>Vasarās vadām ielu vingrošanas nometnes</h2>
+        <p>Mūsu galvenais mērķis ir lai jaunieši aiziet no nometnes zinošu un savas zināšanas var izmantot visai turpmākajai dzīvei</p>
         <ul class="feature-list">
-          <li>Katru dienu programmas ar augstu intensitāti</li>
-          <li>Vingrošana, šovu sagatavošana un komandas aktivitātes</li>
+          <li>Galvenais mērķis ir veicināt jauniešu izpratni par to, kāpēc ir svarīgi regulāri kustēties un veidot veselīgus ikdienas ieradumus.</li>
+          <li>Pavadām laiku kustotie un izaicinot sevi</li>
+          <li>Ļoti atraktīvā veidā mācāies un sportojam kopā</li>
           <li>Atbalstoša un motivējoša vide</li>
         </ul>
       </div>
@@ -84,9 +86,9 @@
           <h2>Mūsuprāt ielu vingrošana ir LABĀKAIS sportaveids ar kuru jauniešus iesaistīt sportā, jo:</h2>
           <ul class="feature-list">
             <li>Uzlabo fiziskās spējas, sākot ar spēku un beidzot ar koordināciju un lokanību.</li>
-            <li>Ļoti zems traumu risks (it īpaši salīdzinot pret sporta zāli).</li>
-            <li>Var iemācīties dažādus ielu vingrošanas elementus elementus</li>
-            <li>Viegli pieejams ikvienam </li>
+            <li>Ļoti zems traumu risks (it īpaši salīdzinot pret sporta zāli un kontakta sporta veidiem).</li>
+            <li>Iespēja iemācīties dažādus ielu vingrošanas elementus</li>
+            <li>Sportaveids ir viegli pieejams </li>
             <li>Valdes locekļi abi ir vieni no stiprakajiem ielu vingrotājiem pasaulē </li>
           </ul>
         </div>
@@ -107,16 +109,16 @@
         <div class="contact-card">
           <h3>Tālrunis un e-pasts</h3>
           <ul class="contact-list">
-            <li>Tālrunis: <a href="tel:+37112345678">+371 1234 5678</a></li>
-            <li>Gmail: <a href="mailto:a7ieluvingrotaji@gmail.com">a7ieluvingrotaji@gmail.com</a></li>
+            <li>Tālrunis: <a href="tel:+37120305479">+371 20305479</a></li>
+            <li>Gmail: <a href="mailto:a7ieluvingrosana@gmail.com">a7ieluvingrosana@gmail.com</a></li>
             <li>Statūti: <a href="/Statūti.pdf" target="_blank" rel="noreferrer">Lejupielādēt</a></li>
           </ul>
         </div>
         <div class="contact-card">
           <h3>Sociālie tīkli</h3>
           <ul class="contact-list">
-            <li>Instagram: <a href="https://www.instagram.com/a7_ielu_vingrotaji" target="_blank" rel="noreferrer">@a7_ielu_vingrotaji</a></li>
-            <li>YouTube: <a href="https://www.youtube.com/@A7IeluVingrotaji" target="_blank" rel="noreferrer">A7 ielu vingrotāji</a></li>
+            <li>Instagram: <a href="https://www.instagram.com/a7ieluvingrotaji?igsh=bGttOHJzOHlxM3R3&utm_source=qr" target="_blank" rel="noreferrer">@a7ieluvingrotaji</a></li>
+            <li>YouTube: <a href="https://www.youtube.com/@A7IeluVingrotaji" target="_blank" rel="noreferrer">Progresā....</a></li>
           </ul>
         </div>
       </div>
