@@ -3,9 +3,9 @@
     <div class="hero-background"></div>
     <div class="hero-overlay"></div>
     <div class="container hero-content">
-      <span class="eyebrow">A7 ielu vingrotāji</span>
+      <span class="eyebrow">Biedrība</span>
       <h1>A7 ielu vingrotāji</h1>
-      <p>Mūsu mērķis - popolartizēt un padarīt ielu vingrošanu pieejamu ikvienam.</p>
+      <p>Mūsu mērķis – popularizēt ielu vingrošanu un padarīt to pieejamu ikvienam.</p>
       <div class="hero-action-links">
         <a class="btn btn-hero btn-primary" href="#trainings">Treniņi</a>
         <a class="btn btn-hero btn-secondary" href="#shows">Šovi</a>
@@ -25,12 +25,12 @@
           <img :src="teamPhotoSrc" @error="onImgError" alt="A7 team photo" />
         </div>
         <div>
-          <p>Šī bilde ir ar A7 sportistiem, tomēr treniņiem var pievienoties ikviens. Arī sievietēm un bērniem, palīdzam progresēt ikvienam </p>
+          <p>Šajā bildē ir redzami A7 sportisti, tomēr treniņiem var pievienoties ikviens. Palīdzam progresēt gan sievietēm, gan bērniem, gan ikvienam citam interesentam.</p>
           <ul class="feature-list">
             <li>Latvijas spēcīgāko ielu vingrotāju vadībā</li>
             <li>Rīgā, Bauskā un Ķekavā</li>
-            <li>Vedojam grupu treniņus balstoties uz sportista vēlamajiem rezultātiem</li>
-            <li>Treniņa beigās vienmēr neliels kopīgs izaicinājums visai grupai</li>
+            <li>Veidojam grupu treniņus, balstoties uz sportista vēlamajiem rezultātiem</li>
+            <li>Treniņa beigās vienmēr ir neliels kopīgs izaicinājums visai grupai</li>
           </ul>
           <a class="btn btn-primary btn-training-form" href="https://docs.google.com/forms/d/e/1FAIpQLScx2y_j9wffW43_AfgOnQKryNw0M9ayDIfnjKGPNjDVMi-4Og/viewform?usp=dialog" target="_blank" rel="noreferrer">Pieteikties treniņiem</a>
         </div>
@@ -43,13 +43,13 @@
       <div class="detail-grid">
         <div class="shows-text">
           <span class="eyebrow">Šovi</span>
-          <h2>Piedāvājam daudzveidīgu šovu, kas neatstāj vienaldzīgos</h2>
+          <h2>Piedāvājam daudzveidīgu šovu, kas neatstāj vienaldzīgu</h2>
           <p>Esam izveidojuši šova komandu, kurā apvienojušies Latvijas labākie spēka un dinamikas atlēti.</p>
           <ul class="feature-list">
             <li>Festivāliem, korporatīvajiem un publiskajiem pasākumiem</li>
             <li>Pārdomāta katra sīkākā detaļa</li>
             <li>Braucam ar saviem stieņiem, aksesuāriem un mūzikas iekārtām</li>
-            <li>Piedāvājam arī paši noorganizēt garākus pasākumus: Šovs + Kopīga iesildīšanās meistarklase + Nelielas, iekļaujošas sacensības skatītājiem</li>
+            <li>Piedāvājam arī paši noorganizēt garākus pasākumus: šovs + kopīga iesildīšanās meistarklase + nelielas, iekļaujošas sacensības skatītājiem</li>
           </ul>
         </div>
         <div class="detail-media">
@@ -67,11 +67,11 @@
       <div>
         <span class="eyebrow">Nometnes</span>
         <h2>Vasarās vadām ielu vingrošanas nometnes</h2>
-        <p>Mūsu galvenais mērķis ir lai jaunieši aiziet no nometnes zinošu un savas zināšanas var izmantot visai turpmākajai dzīvei</p>
+        <p>Mūsu galvenais mērķis ir panākt, lai jaunieši no nometnes aiziet zinoši un iegūtās zināšanas var izmantot visas turpmākās dzīves laikā.</p>
         <ul class="feature-list">
           <li>Galvenais mērķis ir veicināt jauniešu izpratni par to, kāpēc ir svarīgi regulāri kustēties un veidot veselīgus ikdienas ieradumus.</li>
-          <li>Pavadām laiku kustotie un izaicinot sevi</li>
-          <li>Ļoti atraktīvā veidā mācāies un sportojam kopā</li>
+          <li>Pavadām laiku kustoties un izaicinot sevi</li>
+          <li>Ļoti atraktīvā veidā mācāmies un sportojam kopā</li>
           <li>Atbalstoša un motivējoša vide</li>
         </ul>
       </div>
@@ -83,13 +83,13 @@
       <div class="about-grid">
         <div class="about-text">
           <span class="eyebrow">Par mums</span>
-          <h2>Mūsuprāt ielu vingrošana ir LABĀKAIS sportaveids ar kuru jauniešus iesaistīt sportā, jo:</h2>
+          <h2>Mūsuprāt, ielu vingrošana ir LABĀKAIS sporta veids, ar kuru jauniešus iesaistīt sportā, jo:</h2>
           <ul class="feature-list">
             <li>Uzlabo fiziskās spējas, sākot ar spēku un beidzot ar koordināciju un lokanību.</li>
-            <li>Ļoti zems traumu risks (it īpaši salīdzinot pret sporta zāli un kontakta sporta veidiem).</li>
+            <li>Ļoti zems traumu risks, it īpaši salīdzinājumā ar sporta zāli un kontakta sporta veidiem.</li>
             <li>Iespēja iemācīties dažādus ielu vingrošanas elementus</li>
-            <li>Sportaveids ir viegli pieejams </li>
-            <li>Valdes locekļi abi ir vieni no stiprakajiem ielu vingrotājiem pasaulē </li>
+            <li>Sporta veids ir viegli pieejams</li>
+            <li>Abi valdes locekļi ir vieni no spēcīgākajiem ielu vingrotājiem pasaulē</li>
           </ul>
         </div>
         <div class="detail-media">
@@ -103,14 +103,14 @@
     <div class="container">
       <div class="section-header">
         <span class="eyebrow">Kontakti</span>
-        <h2>Sazinieties ar A7 komandai</h2>
+        <h2>Sazinieties ar A7 komandu</h2>
       </div>
       <div class="contact-grid">
         <div class="contact-card">
           <h3>Tālrunis un e-pasts</h3>
           <ul class="contact-list">
             <li>Tālrunis: <a href="tel:+37120305479">+371 20305479</a></li>
-            <li>Gmail: <a href="mailto:a7ieluvingrosana@gmail.com">a7ieluvingrosana@gmail.com</a></li>
+            <li>E-pasts: <a href="mailto:a7ieluvingrosana@gmail.com">a7ieluvingrosana@gmail.com</a></li>
             <li>Statūti: <a href="/Statūti.pdf" target="_blank" rel="noreferrer">Lejupielādēt</a></li>
           </ul>
         </div>
@@ -118,20 +118,20 @@
           <h3>Sociālie tīkli</h3>
           <ul class="contact-list">
             <li>Instagram: <a href="https://www.instagram.com/a7ieluvingrotaji?igsh=bGttOHJzOHlxM3R3&utm_source=qr" target="_blank" rel="noreferrer">@a7ieluvingrotaji</a></li>
-            <li>YouTube: <a href="https://www.youtube.com/@A7IeluVingrotaji" target="_blank" rel="noreferrer">Progresā....</a></li>
+            <li>YouTube: <a href="https://www.youtube.com/@A7IeluVingrotaji" target="_blank" rel="noreferrer">Drīzumā...</a></li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  </template>
+</template>
 
-  <script setup>
-  import { ref } from 'vue';
+<script setup>
+import { ref } from 'vue';
 
-  const teamPhotoSrc = ref('/team-photo.png');
-  function onImgError(e) {
-    e.target.src = '/hero-bg.jpg';
-  }
-  </script>
+const teamPhotoSrc = ref('/team-photo.png');
+function onImgError(e) {
+  e.target.src = '/hero-bg.jpg';
+}
+</script>
