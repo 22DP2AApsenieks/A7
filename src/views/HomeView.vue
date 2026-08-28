@@ -1,4 +1,18 @@
 <template>
+  <div v-if="showAnnouncement" class="announcement-backdrop" @click.self="closeAnnouncement">
+    <section class="announcement-modal" role="dialog" aria-modal="true" aria-labelledby="announcement-title">
+      <button class="announcement-close" type="button" aria-label="Aizvērt paziņojumu" @click="closeAnnouncement">&times;</button>
+      <img class="announcement-image" src="/nometne-photo.png" alt="Bērni un treneri ielu vingrošanas nodarbībā" />
+      <div class="announcement-content">
+        <span class="announcement-kicker">Aktualitāte</span>
+        <h2 id="announcement-title">Ielu vingrošanas pulciņi Pļavniekkalna sākumskolā</h2>
+        <p class="announcement-date">Sākot no 15. septembra</p>
+        <p>Ar prieku paziņojam, ka vadīsim ielu vingrošanas pulciņus Pļavniekkalna sākumskolā. Galvenais pulciņu mērķis ir veicināt aktīvu dzīvesveidu, uzlabot fiziskās spējas un veidot izpratni par veselīgu dzīvsveidu.</p>
+        <a class="btn btn-primary announcement-action" href="https://docs.google.com/forms/d/e/1FAIpQLScx2y_j9wffW43_AfgOnQKryNw0M9ayDIfnjKGPNjDVMi-4Og/viewform?usp=dialog" target="_blank" rel="noreferrer" @click="closeAnnouncement">Pieteikties pulciņam</a>
+      </div>
+    </section>
+  </div>
+
   <section id="top" class="hero home-hero">
     <div class="hero-background"></div>
     <div class="hero-overlay"></div>
@@ -118,7 +132,7 @@
           <h3>Sociālie tīkli</h3>
           <ul class="contact-list">
             <li>Instagram: <a href="https://www.instagram.com/a7ieluvingrotaji?igsh=bGttOHJzOHlxM3R3&utm_source=qr" target="_blank" rel="noreferrer">@a7ieluvingrotaji</a></li>
-            <li>YouTube: <a href="https://www.youtube.com/@A7IeluVingrotaji" target="_blank" rel="noreferrer">Drīzumā...</a></li>
+            <li>YouTube: <a href="https://www.youtube.com/@A7IeluVingrotaji" target="_blank" rel="noreferrer">@a7ieluvingrotaji</a></li>
           </ul>
         </div>
       </div>
@@ -128,9 +142,22 @@
 </template>
 
 <script setup>
-import { ref } from 'vue';
+import { onMounted, onUnmounted, ref } from 'vue';
 
 const teamPhotoSrc = ref('/team-photo.png');
+const showAnnouncement = ref(true);
+
+function closeAnnouncement() {
+  showAnnouncement.value = false;
+}
+
+function onEscape(event) {
+  if (event.key === 'Escape') closeAnnouncement();
+}
+
+onMounted(() => window.addEventListener('keydown', onEscape));
+onUnmounted(() => window.removeEventListener('keydown', onEscape));
+
 function onImgError(e) {
   e.target.src = '/hero-bg.jpg';
 }
