@@ -8,7 +8,7 @@
         <h2 id="announcement-title">Ielu vingrošanas pulciņi Pļavniekkalna sākumskolā</h2>
         <p class="announcement-date">Sākot no 15. septembra</p>
         <p>Ar prieku paziņojam, ka vadīsim ielu vingrošanas pulciņus Pļavniekkalna sākumskolā. Galvenais pulciņu mērķis ir veicināt aktīvu dzīvesveidu, uzlabot fiziskās spējas un veidot izpratni par veselīgu dzīvsveidu.</p>
-        <a class="btn btn-primary announcement-action" href="https://docs.google.com/forms/d/e/1FAIpQLScx2y_j9wffW43_AfgOnQKryNw0M9ayDIfnjKGPNjDVMi-4Og/viewform?usp=dialog" target="_blank" rel="noreferrer" @click="closeAnnouncement">Pieteikties pulciņam</a>
+        <a class="btn btn-primary announcement-action" href="https://docs.google.com/forms/d/e/1FAIpQLSd7xaFHjC5orT6gsZMWTufrmrmNUGWkk6Kn5CKNX5Y6NnrvvQ/viewform?usp=dialog" target="_blank" rel="noreferrer" @click="closeAnnouncement">Pieteikties pulciņam</a>
       </div>
     </section>
   </div>
