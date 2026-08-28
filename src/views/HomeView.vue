@@ -2,8 +2,8 @@
   <div v-if="showAnnouncement" class="announcement-backdrop" @click.self="closeAnnouncement">
     <section class="announcement-modal" role="dialog" aria-modal="true" aria-labelledby="announcement-title">
       <button class="announcement-close" type="button" aria-label="Aizvērt paziņojumu" @click="closeAnnouncement">&times;</button>
-      <img class="announcement-image" src="/nometne-photo.png" alt="Bērni un treneri ielu vingrošanas nodarbībā" />
       <div class="announcement-content">
+        <img class="announcement-school-logo" src="/plavniekkalna-logo.jpg" alt="Pļavniekkalna sākumskolas logo" />
         <span class="announcement-kicker">Aktualitāte</span>
         <h2 id="announcement-title">Ielu vingrošanas pulciņi Pļavniekkalna sākumskolā</h2>
         <p class="announcement-date">Sākot no 15. septembra</p>
@@ -46,7 +46,10 @@
             <li>Veidojam grupu treniņus, balstoties uz sportista vēlamajiem rezultātiem</li>
             <li>Treniņa beigās vienmēr ir neliels kopīgs izaicinājums visai grupai</li>
           </ul>
-          <a class="btn btn-primary btn-training-form" href="https://docs.google.com/forms/d/e/1FAIpQLScx2y_j9wffW43_AfgOnQKryNw0M9ayDIfnjKGPNjDVMi-4Og/viewform?usp=dialog" target="_blank" rel="noreferrer">Pieteikties treniņiem</a>
+          <div class="training-actions">
+            <a class="btn btn-primary btn-training-form" href="https://docs.google.com/forms/d/e/1FAIpQLScx2y_j9wffW43_AfgOnQKryNw0M9ayDIfnjKGPNjDVMi-4Og/viewform?usp=dialog" target="_blank" rel="noreferrer">Pieteikties treniņiem</a>
+            <button class="btn btn-club-form" type="button" @click="showAnnouncement = true">Pieteikties pulciņam</button>
+          </div>
         </div>
       </div>
     </div>
