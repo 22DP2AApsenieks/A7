@@ -133,10 +133,24 @@
         </div>
         <div class="contact-card">
           <h3>Sociālie tīkli</h3>
-          <ul class="contact-list">
-            <li>Instagram: <a href="https://www.instagram.com/a7ieluvingrotaji?igsh=bGttOHJzOHlxM3R3&utm_source=qr" target="_blank" rel="noreferrer">@a7ieluvingrotaji</a></li>
-            <li>YouTube: <a href="https://www.youtube.com/@A7IeluVingrotaji" target="_blank" rel="noreferrer">@a7ieluvingrotaji</a></li>
-          </ul>
+          <div class="social-links">
+            <a class="social-link" href="https://www.instagram.com/a7ieluvingrotaji?igsh=bGttOHJzOHlxM3R3&utm_source=qr" target="_blank" rel="noreferrer">
+              <span>Instagram</span>
+              <strong>@a7ieluvingrotaji</strong>
+            </a>
+            <a class="social-link" href="https://www.facebook.com/share/1BoXpDX1zB/?mibextid=wwXIfr" target="_blank" rel="noreferrer">
+              <span>Facebook</span>
+              <strong>A7 ielu vingrotāji</strong>
+            </a>
+            <a class="social-link" href="https://www.tiktok.com/@a7ieluvingrotaji/video/7667657121697221910" target="_blank" rel="noreferrer">
+              <span>TikTok</span>
+              <strong>@a7ieluvingrotaji</strong>
+            </a>
+            <a class="social-link" href="https://www.youtube.com/@A7IeluVingrotaji" target="_blank" rel="noreferrer">
+              <span>YouTube</span>
+              <strong>@a7ieluvingrotaji</strong>
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -148,7 +162,7 @@
 import { onMounted, onUnmounted, ref } from 'vue';
 
 const teamPhotoSrc = ref('/team-photo.png');
-const showAnnouncement = ref(true);
+const showAnnouncement = ref(false);
 
 function closeAnnouncement() {
   showAnnouncement.value = false;
