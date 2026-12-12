@@ -1,14 +1,30 @@
 <template>
-  <div v-if="showAnnouncement" class="announcement-backdrop" @click.self="closeAnnouncement">
-    <section class="announcement-modal" role="dialog" aria-modal="true" aria-labelledby="announcement-title">
-      <button class="announcement-close" type="button" aria-label="Aizvērt paziņojumu" @click="closeAnnouncement">&times;</button>
-      <div class="announcement-content">
-        <img class="announcement-school-logo" src="/plavniekkalna-logo.jpg" alt="Pļavniekkalna sākumskolas logo" />
-        <span class="announcement-kicker">Aktualitāte</span>
-        <h2 id="announcement-title">Ielu vingrošanas pulciņi Pļavniekkalna sākumskolā</h2>
-        <p class="announcement-date">Sākot no 15. septembra</p>
-        <p>Ar prieku paziņojam, ka vadīsim ielu vingrošanas pulciņus Pļavniekkalna sākumskolā. Galvenais pulciņu mērķis ir veicināt aktīvu dzīvesveidu, uzlabot fiziskās spējas un veidot izpratni par veselīgu dzīvsveidu.</p>
-        <a class="btn btn-primary announcement-action" href="https://docs.google.com/forms/d/e/1FAIpQLSd7xaFHjC5orT6gsZMWTufrmrmNUGWkk6Kn5CKNX5Y6NnrvvQ/viewform?usp=dialog" target="_blank" rel="noreferrer" @click="closeAnnouncement">Pieteikties pulciņam</a>
+  <div v-if="showPrivateTraining" class="private-training-backdrop" @click.self="closePrivateTraining">
+    <section class="private-training-modal" role="dialog" aria-modal="true" aria-labelledby="private-training-title">
+      <button class="private-training-close" type="button" aria-label="Aizvērt privāto treniņu informāciju" @click="closePrivateTraining">&times;</button>
+      <div class="private-training-content">
+        <span class="private-training-kicker">Privātie treniņi</span>
+        <h2 id="private-training-title">A7 ielu vingrošanas treneri:</h2>
+        <div class="trainer-grid">
+          <article v-for="(trainer, index) in trainers" :key="index" class="trainer-card">
+            <img v-if="trainer.image" class="trainer-image" :src="trainer.image" :alt="trainer.name" />
+            <div v-else class="trainer-image trainer-image-placeholder">Trenera foto</div>
+            <div class="trainer-info">
+              <h3>{{ trainer.name }}</h3>
+              <p>{{ trainer.description }}</p>
+              <dl class="trainer-details">
+                <div class="trainer-detail">
+                  <dt>Sasniegumi un pieredze</dt>
+                  <dd>{{ trainer.experience || 'Pievienojiet trenera sasniegumus un pieredzi' }}</dd>
+                </div>
+                <div class="trainer-detail">
+                  <dt>Kontaktinformācija</dt>
+                  <dd>{{ trainer.contact || 'Pievienojiet tālruni vai sociālo tīklu informāciju' }}</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
   </div>
@@ -39,16 +55,17 @@
           <img :src="teamPhotoSrc" @error="onImgError" alt="A7 team photo" />
         </div>
         <div>
-          <p>Šajā bildē ir redzami A7 sportisti, tomēr treniņiem var pievienoties ikviens. Palīdzam progresēt gan sievietēm, gan bērniem, gan ikvienam citam interesentam.</p>
+          <p>Šajā bildē ir redzami A7 sportisti, tomēr treniņiem var pievienoties ikviens. Piedāvājam grupu treniņus, ielu vingrošanu un privātos treniņus dažāda vecuma un sagatavotības cilvēkiem.</p>
           <ul class="feature-list">
             <li>Latvijas spēcīgāko ielu vingrotāju vadībā</li>
-            <li>Rīgā, Bauskā un Ķekavā</li>
-            <li>Veidojam grupu treniņus, balstoties uz sportista vēlamajiem rezultātiem</li>
-            <li>Treniņa beigās vienmēr ir neliels kopīgs izaicinājums visai grupai</li>
+            <li>ielu vingrošana Ķekavā, Rīgā un Jūrmalā</li>
+            <li>Aicināts ikviens: Ielu vingrošana var tikt peilāgota katram</li>
           </ul>
           <div class="training-actions">
-            <a class="btn btn-primary btn-training-form" href="https://docs.google.com/forms/d/e/1FAIpQLScx2y_j9wffW43_AfgOnQKryNw0M9ayDIfnjKGPNjDVMi-4Og/viewform?usp=dialog" target="_blank" rel="noreferrer">Pieteikties treniņiem</a>
-            <button class="btn btn-club-form" type="button" @click="showAnnouncement = true">Pieteikties pulciņam</button>
+            <a class="btn btn-primary btn-training-form" href="https://docs.google.com/forms/d/e/1FAIpQLSf5_0XEpqZk_oxAAHZgx3bB6EptZ7vzwx16dlH_pS4sc0gXmA/viewform" target="_blank" rel="noreferrer">Grupu treniņi Rīgā</a>
+            <a class="btn btn-training-form" href="https://docs.google.com/forms/d/e/1FAIpQLSc-n0x3ECWBvj3D0kGKxILSQDbfsJzv35XZS1coRue3eMDuKg/viewform?usp=header" target="_blank" rel="noreferrer">Ielu vingrošana Jūrmalā</a>
+            <button class="btn btn-club-form" type="button" @click="showPrivateTraining = true">Privātie treniņi</button>
+            <a class="btn btn-club-form" href="https://docs.google.com/forms/d/e/1FAIpQLSd7xaFHjC5orT6gsZMWTufrmrmNUGWkk6Kn5CKNX5Y6NnrvvQ/viewform?usp=dialog" target="_blank" rel="noreferrer">Pulciņi</a>
           </div>
         </div>
       </div>
@@ -68,6 +85,7 @@
             <li>Braucam ar saviem stieņiem, aksesuāriem un mūzikas iekārtām</li>
             <li>Piedāvājam arī paši noorganizēt garākus pasākumus: šovs + kopīga iesildīšanās meistarklase + nelielas, iekļaujošas sacensības skatītājiem</li>
           </ul>
+          <a class="btn btn-primary show-offer-button" href="https://docs.google.com/document/d/1u9xxFHgLwgdGVxh9h7C3EX6_jGezXY9V4FsgveZBV3U/edit?usp=sharing" target="_blank" rel="noreferrer">Šovu piedāvājums un tāme</a>
         </div>
         <div class="detail-media">
           <video class="shows-video" src="/shows-video.mp4" playsinline autoplay muted loop preload="metadata" poster="/hero-bg.jpg" aria-label="A7 show video"></video>
@@ -162,14 +180,35 @@
 import { onMounted, onUnmounted, ref } from 'vue';
 
 const teamPhotoSrc = ref('/team-photo.png');
-const showAnnouncement = ref(false);
+const showPrivateTraining = ref(false);
+const trainers = [
+  {
+    name: 'Ādams Apšenieks',
+    image: '/adam.jpeg',
+    experience: '20 gadu vecumā ieguva 7 vietu pasaules čempionātā ielu vingrošanā, viens no latvijas spēcīgākajiem ielu vingrotājiem. Biedrības valdes loceklis un dibinātājs.',
+    contact: '29770610',
+  },
+  {
+    name: 'Edgars Mediņš',
+    image: '/edgars.jpeg',
+    experience: 'Biedrības valdes loceklis un dibinātājs.',
+    contact: '20305479',
+  },
+  {
+    name: 'Elīss Jānis Depše',
+    image: '',
+    description: 'Freestyle treneris',
+    experience: '',
+    contact: '',
+  },
+];
 
-function closeAnnouncement() {
-  showAnnouncement.value = false;
+function closePrivateTraining() {
+  showPrivateTraining.value = false;
 }
 
 function onEscape(event) {
-  if (event.key === 'Escape') closeAnnouncement();
+  if (event.key === 'Escape') closePrivateTraining();
 }
 
 onMounted(() => window.addEventListener('keydown', onEscape));

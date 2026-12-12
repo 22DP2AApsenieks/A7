@@ -36,118 +36,131 @@ a {
   text-decoration: none;
 }
 
-.announcement-backdrop {
+.private-training-backdrop {
   position: fixed;
   inset: 0;
   z-index: 50;
   display: grid;
   place-items: center;
-  padding: 10vh 24px;
-  background: rgba(17, 29, 34, 0.52);
+  padding: 6vh 24px;
+  background: rgba(0, 0, 0, 0.72);
   backdrop-filter: blur(6px);
-  animation: announcement-fade-in 0.25s ease both;
+  animation: private-training-fade-in 0.25s ease both;
 }
 
-.announcement-modal {
+.private-training-modal {
   position: relative;
-  width: min(100%, 560px);
-  max-height: 80vh;
-  padding: 0;
+  width: min(100%, 960px);
+  max-height: 88vh;
   overflow-y: auto;
   background: #fff;
-  border: 1px solid rgba(43, 111, 142, 0.2);
+  border: 1px solid rgba(22, 35, 43, 0.12);
   border-radius: 28px;
-  box-shadow: 0 24px 90px rgba(18, 48, 57, 0.28);
-  animation: announcement-rise 0.35s 0.05s ease both;
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.4);
+  animation: private-training-rise 0.35s 0.05s ease both;
 }
 
-.announcement-image {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  object-position: center 56%;
-}
-
-.announcement-content {
+.private-training-content {
   padding: clamp(22px, 4vw, 32px);
 }
 
-.announcement-school-logo {
-  width: 78px;
-  height: 78px;
-  margin-bottom: 18px;
-  object-fit: contain;
-  background: #fff;
-  border: 1px solid rgba(22, 35, 43, 0.12);
-  border-radius: 14px;
-}
-
-.announcement-close {
+.private-training-close {
   position: absolute;
-  top: 18px;
-  right: 18px;
+  top: 12px;
+  right: 12px;
   width: 40px;
   height: 40px;
-  border: 1px solid rgba(22, 35, 43, 0.16);
+  border: 1px solid rgba(22, 35, 43, 0.2);
   border-radius: 50%;
-  background: rgba(247, 248, 244, 0.78);
+  background: #fff;
   color: #16232b;
   font-size: 1.7rem;
   line-height: 1;
   cursor: pointer;
 }
 
-.announcement-close:hover,
-.announcement-close:focus-visible {
-  background: #fff;
+.private-training-close:hover,
+.private-training-close:focus-visible {
+  background: #f0f0f0;
 }
 
-.announcement-kicker {
+.private-training-kicker {
   display: block;
-  margin-bottom: 14px;
-  color: #2b6f8e;
+  margin-bottom: 8px;
+  color: var(--accent);
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
 
-.announcement-modal h2 {
-  max-width: 24ch;
-  margin: 0 0 12px;
+.private-training-modal h2 {
+  margin: 0 48px 24px 0;
   font-size: clamp(1.55rem, 4vw, 2.2rem);
   line-height: 1.08;
   color: #16232b;
 }
 
-.announcement-date {
-  margin: 0 0 12px;
-  color: #4d8767;
-  font-size: 1rem;
-  font-weight: 800;
+.trainer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
 }
 
-.announcement-modal > p:not(.announcement-date) {
-  margin: 0;
-  color: var(--muted);
+.trainer-card {
+  overflow: hidden;
+  border: 1px solid rgba(22, 35, 43, 0.12);
+  border-radius: 18px;
+  background: #fff;
 }
 
-.announcement-content > p:not(.announcement-date) {
+.trainer-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.trainer-image-placeholder {
+  display: grid;
+  place-items: center;
+  background: #e9e9e9;
+  color: #59636a;
+  font-weight: 700;
+}
+
+.trainer-info {
+  padding: 18px;
   color: #53636a;
-  font-size: 0.95rem;
-  line-height: 1.5;
 }
 
-.announcement-modal .announcement-action {
-  margin-top: 20px;
-  padding: 11px 20px;
-  background: #70aa82;
-  color: #fff;
+.trainer-info h3 {
+  margin: 0 0 8px;
+  color: #16232b;
+  font-size: 1.2rem;
 }
 
-.announcement-modal .announcement-action:hover,
-.announcement-modal .announcement-action:focus-visible {
-  background: #5d966f;
+.trainer-info p {
+  margin: 0;
+}
+
+.trainer-details {
+  display: grid;
+  gap: 14px;
+  margin: 18px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(22, 35, 43, 0.12);
+}
+
+.trainer-detail dt {
+  margin-bottom: 3px;
+  color: #16232b;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.trainer-detail dd {
+  margin: 0;
+  overflow-wrap: anywhere;
 }
 
 .training-actions {
@@ -169,14 +182,24 @@ a {
   border-color: #242424;
 }
 
-@keyframes announcement-fade-in {
+@keyframes private-training-fade-in {
   from { opacity: 0; }
   to { opacity: 1; }
 }
 
-@keyframes announcement-rise {
+@keyframes private-training-rise {
   from { opacity: 0; transform: translateY(12px) scale(0.98); }
   to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (max-width: 760px) {
+  .trainer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trainer-image {
+    height: 260px;
+  }
 }
 
 button,
@@ -528,6 +551,11 @@ button,
 
 #shows .feature-list {
   font-size: 1rem;
+}
+
+#shows .show-offer-button {
+  align-self: flex-start;
+  margin-top: 8px;
 }
 
 /* For the shows video, apply 30% smaller scale */
