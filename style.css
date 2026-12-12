@@ -170,6 +170,10 @@ a {
   margin-top: 28px;
 }
 
+.training-actions .btn-training-form {
+  margin-top: 0;
+}
+
 .btn-club-form {
   background: #000;
   border-color: #000;
@@ -820,6 +824,12 @@ button,
 
   .btn {
     width: 100%;
+  }
+
+  .training-actions {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
   }
 
   .hero-action-links {
