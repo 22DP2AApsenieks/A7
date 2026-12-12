@@ -85,7 +85,7 @@
             <li>Braucam ar saviem stieņiem, aksesuāriem un mūzikas iekārtām</li>
             <li>Piedāvājam arī paši noorganizēt garākus pasākumus: šovs + kopīga iesildīšanās meistarklase + nelielas, iekļaujošas sacensības skatītājiem</li>
           </ul>
-          <a class="btn btn-primary show-offer-button" href="https://docs.google.com/document/d/1u9xxFHgLwgdGVxh9h7C3EX6_jGezXY9V4FsgveZBV3U/edit?usp=sharing" target="_blank" rel="noreferrer">Šovu piedāvājums un tāme</a>
+          <a class="btn btn-primary show-offer-button" href="/Ielu%20vingro%C5%A1anas%20%C5%A1ovu%20pied%C4%81v%C4%81jums%20un%20t%C4%81me.pdf" target="_blank" rel="noreferrer">Lejupielādēt tāmi</a>
         </div>
         <div class="detail-media">
           <video class="shows-video" src="/shows-video.mp4" playsinline autoplay muted loop preload="metadata" poster="/hero-bg.jpg" aria-label="A7 show video"></video>
@@ -97,7 +97,15 @@
   <section id="camps" class="section highlight">
     <div class="container detail-grid">
       <div class="detail-media">
-        <img src="/nometne-photo.png" alt="Camp session" />
+        <iframe
+          class="camp-video"
+          src="https://www.youtube-nocookie.com/embed/o-607LZ7Jd4"
+          title="Ielu vingrošanas nometnes video"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
       </div>
       <div>
         <span class="eyebrow">Nometnes</span>
@@ -191,15 +199,15 @@ const trainers = [
   {
     name: 'Edgars Mediņš',
     image: '/edgars.jpeg',
-    experience: 'Biedrības valdes loceklis un dibinātājs.',
+    experience: 'Sertificēts fitnesa un ielu vingrošanas treneris. Sacensību sportists. Biedrības valdes loceklis un dibinātājs.',
     contact: '20305479',
   },
   {
     name: 'Elīss Jānis Depše',
     image: '',
     description: 'Freestyle treneris',
-    experience: '',
-    contact: '',
+    experience: '...',
+    contact: '26365668',
   },
 ];
 
