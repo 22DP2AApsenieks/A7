@@ -1,4 +1,15 @@
 <template>
+  <div v-if="showCompetitionPopup" class="private-training-backdrop" @click.self="closeCompetitionPopup">
+    <section class="private-training-modal competition-modal" role="dialog" aria-modal="true" aria-labelledby="competition-title">
+      <button class="private-training-close" type="button" aria-label="Aizvērt sacensību informāciju" @click="closeCompetitionPopup">&times;</button>
+      <div class="private-training-content competition-content">
+        <h2 id="competition-title">Nākamās sacensības</h2>
+        <img class="competition-poster" src="/DynamixOnly16JanPOSTER.jpg" alt="Dynamix Only sacensību plakāts" />
+        <p class="competition-signup">Drīz pieteikšanās tiks atvērta.</p>
+      </div>
+    </section>
+  </div>
+
   <div v-if="showPrivateTraining" class="private-training-backdrop" @click.self="closePrivateTraining">
     <section class="private-training-modal" role="dialog" aria-modal="true" aria-labelledby="private-training-title">
       <button class="private-training-close" type="button" aria-label="Aizvērt privāto treniņu informāciju" @click="closePrivateTraining">&times;</button>
@@ -189,6 +200,7 @@ import { onMounted, onUnmounted, ref } from 'vue';
 
 const teamPhotoSrc = ref('/team-photo.png');
 const showPrivateTraining = ref(false);
+const showCompetitionPopup = ref(true);
 const trainers = [
   {
     name: 'Ādams Apšenieks',
@@ -215,8 +227,15 @@ function closePrivateTraining() {
   showPrivateTraining.value = false;
 }
 
+function closeCompetitionPopup() {
+  showCompetitionPopup.value = false;
+}
+
 function onEscape(event) {
-  if (event.key === 'Escape') closePrivateTraining();
+  if (event.key === 'Escape') {
+    closePrivateTraining();
+    closeCompetitionPopup();
+  }
 }
 
 onMounted(() => window.addEventListener('keydown', onEscape));
