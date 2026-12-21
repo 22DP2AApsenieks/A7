@@ -5,7 +5,10 @@
       <div class="private-training-content competition-content">
         <h2 id="competition-title">Nākamās sacensības</h2>
         <img class="competition-poster" src="/DynamixOnly16JanPOSTER.jpg" alt="Dynamix Only sacensību plakāts" />
-        <p class="competition-signup">Drīz pieteikšanās tiks atvērta.</p>
+        <div class="competition-actions">
+          <a class="btn btn-primary" href="https://forms.gle/pGWgzpmuNz22ZtLr9" target="_blank" rel="noopener noreferrer">Reģistrēties</a>
+          <a class="btn btn-secondary" href="https://docs.google.com/document/d/1DIigXNPcg_yVpTGrmVWa9qWMOm4I1yveFMVKCtJ5gqg/edit?usp=drivesdk" target="_blank" rel="noopener noreferrer">Nolikums</a>
+        </div>
       </div>
     </section>
   </div>
