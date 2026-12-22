@@ -7,7 +7,7 @@
         <img class="competition-poster" src="/DynamixOnly16JanPOSTER.jpg" alt="Dynamix Only sacensību plakāts" />
         <div class="competition-actions">
           <a class="btn btn-primary" href="https://forms.gle/pGWgzpmuNz22ZtLr9" target="_blank" rel="noopener noreferrer">Reģistrēties</a>
-          <a class="btn btn-secondary" href="https://docs.google.com/document/d/1DIigXNPcg_yVpTGrmVWa9qWMOm4I1yveFMVKCtJ5gqg/edit?usp=drivesdk" target="_blank" rel="noopener noreferrer">Nolikums</a>
+          <a class="btn btn-secondary" href="/VIESU%C4%BBU%20C%C4%AA%C5%85AS.pdf" target="_blank" rel="noopener noreferrer">Nolikums</a>
         </div>
       </div>
     </section>
