@@ -208,7 +208,7 @@ const trainers = [
   {
     name: 'Ādams Apšenieks',
     image: '/adam.jpeg',
-    experience: '20 gadu vecumā ieguva 7 vietu pasaules čempionātā ielu vingrošanā, viens no latvijas spēcīgākajiem ielu vingrotājiem. Biedrības valdes loceklis un dibinātājs.',
+    experience: '7 vieta pasaules čempionātā ielu vingrošanā, viens no Latvijas spēcīgākajiem ielu vingrotājiem. Biedrības valdes loceklis un dibinātājs.',
     contact: '29770610',
   },
   {
